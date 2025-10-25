@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Medicines</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h2 class="animated-slide">Medicines</h2>
+
+<form id="addMedicineForm" class="animated-fade">
+    <input type="text" id="medName" placeholder="Medicine Name" required>
+    <input type="number" id="quantity" placeholder="Quantity" required>
+    <input type="date" id="expiry" placeholder="Expiry Date" required>
+    <button type="submit" class="btn-hover">Add Medicine</button>
+</form>
+
+<div id="medicinesTable" class="content-area animated-slide"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

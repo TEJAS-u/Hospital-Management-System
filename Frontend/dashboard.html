@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1 class="animated-slide">Hospital Dashboard</h1>
+<div class="tabs animated-fade">
+    <button id="patientsTab" class="tab-btn">Patients</button>
+    <button id="medicinesTab" class="tab-btn">Medicines</button>
+</div>
+
+<div id="content" class="content-area animated-slide"></div>
+
+<!-- Modal for viewing details -->
+<div id="modal" class="modal">
+    <div class="modal-content animated-fade">
+        <span id="closeModal">&times;</span>
+        <div id="modalBody"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
